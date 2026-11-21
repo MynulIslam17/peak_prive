@@ -16,6 +16,8 @@ import sys
 import urllib.error
 import urllib.request
 
+import utils.transport
+import utils.session
 BASE = "https://api.peakprivee.com/api/v1"
 
 ACCOUNTS = {
