@@ -56,3 +56,5 @@ app.*.map.json
 *.cer
 *.mobileprovision
 *.certSigningRequest
+config.bat
+node_modules
